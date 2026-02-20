@@ -3,6 +3,7 @@ import json
 
 def request_func(start, end):
     try:
+        #the file api_key.txt in this case will be any file where you store your respective api key.
         with open("api_key.txt", "r") as f:
             api_key = f.read()
     except Exception as e:
@@ -20,3 +21,4 @@ def request_func(start, end):
     return
 
     
+
